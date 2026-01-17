@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laundry Service</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      overflow:hidden; /* no scroll */
+    }
+
+    /* NAVBAR */
+    nav{
+      height:10vh;
+      padding:0 5vw;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      background:#ffffff;
+      box-shadow:0 4px 20px rgba(0,0,0,0.05);
+    }
+
+    .logo{
+      font-size:24px;
+      font-weight:700;
+      color:#2563eb;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:30px;
+    }
+
+    .nav-links a{
+      text-decoration:none;
+      color:#334155;
+      font-weight:500;
+    }
+
+    .user-name{
+      font-weight:600;
+      color:#0f172a;
+    }
+
+    /* HERO SECTION */
+    .hero{
+      height:90vh;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 5vw;
+      background:linear-gradient(to right, #f8fbff, #eef4ff);
+    }
+
+    .hero-left{
+      width:50%;
+    }
+
+    .hero-left h1{
+      font-size:3.2vw;
+      line-height:1.2;
+      color:#0f172a;
+    }
+
+    .hero-left p{
+      margin:20px 0;
+      font-size:1.1vw;
+      color:#475569;
+      max-width:500px;
+    }
+
+    .hero-left button{
+      padding:14px 30px;
+      font-size:16px;
+      background:#2563eb;
+      color:white;
+      border:none;
+      border-radius:10px;
+      cursor:pointer;
+    }
+
+    .hero-right{
+      width:45%;
+      display:flex;
+      justify-content:center;
+    }
+
+    .hero-right img{
+      width:100%;
+      max-width:500px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width:900px){
+      .hero{
+        flex-direction:column;
+        text-align:center;
+      }
+      .hero-left,.hero-right{
+        width:100%;
+      }
+      .hero-left h1{
+        font-size:28px;
+      }
+      .hero-left p{
+        font-size:14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">CleanWash</div>
+
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="user-name">Hi, Swastik</div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Premium Laundry <br> Services at Your Doorstep</h1>
+      <p>
+        We provide fast, affordable, and professional laundry services.
+        Schedule a pickup and get fresh, clean clothes delivered to you.
+      </p>
+      <button>Book a Service Today</button>
+    </div>
+
+    <div class="hero-right">
+      <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c" alt="Laundry Service">
+    </div>
+  </section>
+
+</body>
+</html>
